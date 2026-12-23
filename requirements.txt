@@ -3,3 +3,4 @@ pycryptodome
 protobuf-decoder
 opuslib
 flask
+yt-dlp
